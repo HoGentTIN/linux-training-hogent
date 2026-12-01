@@ -1,7 +1,7 @@
 # Dockerfile with the necessary tools to build the PDFs and mkdocs sites
 # for the linux-training-hogent repository.
 
-FROM ubuntu:24.04
+FROM ubuntu:26.10
 ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && \
     apt-get install --yes --no-install-recommends \
