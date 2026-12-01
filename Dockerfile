@@ -11,6 +11,7 @@ RUN apt-get update && \
         lmodern \
         make \
         mkdocs \
+        mkdocs-git-revision-date-localized-plugin \
         mkdocs-material \
         pandoc \
         pipx \
