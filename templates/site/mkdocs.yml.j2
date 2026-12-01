@@ -36,6 +36,13 @@ markdown_extensions:
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 
+plugins:
+  - git-revision-date-localized:
+      enable_creation_date: true
+      type: datetime
+      # Don't forget to adjust your CI pipeline to get all the info necessary:
+      # https://github.com/timvink/mkdocs-git-revision-date-localized-plugin?tab=readme-ov-file#note-when-using-build-environments
+
 theme:
   name: material
   logo: "https://img.icons8.com/ios/2x/ffffff/linux.png"
